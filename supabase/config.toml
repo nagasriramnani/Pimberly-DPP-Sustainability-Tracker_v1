@@ -1,0 +1,31 @@
+project_id = "ligxnopytthzfvcphurk"
+
+[functions.validate_product]
+verify_jwt = false
+
+[functions.recommendations]
+verify_jwt = false
+
+[functions.explain]
+verify_jwt = false
+
+[functions.generate_dpp]
+verify_jwt = false
+
+[functions.generate_qr]
+verify_jwt = false
+
+[functions.summary_report]
+verify_jwt = false
+
+[functions.seed_dpp_all]
+verify_jwt = false
+
+[functions.export_all]
+verify_jwt = false
+
+[functions.p]
+verify_jwt = false
+
+[functions.dpp_txt]
+verify_jwt = false
