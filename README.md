@@ -131,6 +131,9 @@ VITE_API_TIMEOUT=30000
 # Feature Flags
 VITE_ENABLE_ANALYTICS=true
 VITE_ENABLE_DEBUG=false
+
+#openAI
+OpenAI_KEY = " Your Open AI Key"
 ```
 
 ## Usage
